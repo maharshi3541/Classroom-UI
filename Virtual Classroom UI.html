@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Virtual Classroom - Student UI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        /* PAGE BACKGROUND */
+        body {
+            background: #1e1e1e;
+        }
+
+        /* MAIN FRAME (16:10) */
+        .container {
+            width: 1200px;
+            height: 800px;
+            margin: 20px auto;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            border: 2px solid #ccc;
+        }
+
+        /* TOP TITLE BAR */
+        .top-title {
+            background: #cfd8f6;
+            text-align: center;
+            padding: 8px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 20px;
+            background: #f5f7ff;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .header nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        /* NAV BAR */
+        .navbar {
+            background: #2f80ed;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: 500;
+        }
+
+        /* MAIN SECTION */
+        .main {
+            display: flex;
+            flex: 1;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 260px;
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 15px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* CONTENT */
+        .content {
+            flex: 1;
+            padding: 20px;
+            background: #f9fafc;
+        }
+
+        /* LIVE CLASS */
+        .video-box {
+            background: #000;
+            height: 400px;
+            margin-bottom: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        /* CARD */
+        .card {
+            background: white;
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #2f80ed;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="top-title">
+            Virtual Classroom </div>
+
+        <!-- HEADER -->
+        <div class="header">
+            <div>Godolkin University</div>
+            <nav>
+                <a href="https://youtu.be/dQw4w9WgXcQ?si=2PtbaAGhW40R0zGS">Home</a> |
+                <a href="https://youtu.be/YR12Z8f1Dh8">Dashboard</a> |
+                <a href="https://youtu.be/ug5RIt4r5oc">Contact</a>
+            </nav>
+        </div>
+
+        <!-- NAVBAR -->
+        <div class="navbar">
+            Welcome Maharshi Kankotiya | 2A | FY
+        </div>
+
+
+
+        <!-- MAIN -->
+        <div class="main">
+
+            <!-- SIDEBAR -->
+            <div class="sidebar">
+                <h3>Dashboard</h3>
+                <ul>
+                    <li><a href="https://youtu.be/g731fG55QJQ">My Courses</a></li>
+                    <li><a href="https://youtu.be/Z9oThmTT6j0">Live Class</a></li>
+                    <li><a href="https://youtube.com/shorts/7Bx1S-3nDuU?si=YJ-rADpYI0zWBgg4">Assignments</a></li>
+                    <li><a href="#">Materials</a></li>
+                    <li><a href="#">Attendance</a></li>
+                    <li><a href="#">Notifications</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTENT -->
+            <div class="content">
+
+                <h3>LIVE CLASS: Python<h3>
+
+                        <!-- VIDEO -->
+                        <div class="video-box">
+                            Live Video Feed
+                        </div>
+
+                        <!-- CARDS -->
+                        <div class="grid">
+
+                            <div class="card">
+                                <b>Upcoming Classes</b><br>
+                                Math - 10:00 AM<br>
+                                Verbal Ability - 12:00 PM
+                            </div>
+
+                            <div class="card">
+                                <b>Assignments</b><br>
+                                Maths1 - Due Today<br>
+                                Web Dev. 2 - Due Tomorrow
+                            </div>
+
+                            <div class="card">
+                                <b>Study Materials</b><br>
+                                Physics Unit-9 Notes.pdf<br>
+                                Chemistry Slides.ppt
+                            </div>
+
+                        </div>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            © 2026 Godolkin University all rights are Not Reserved | Privacy Policy | Contact Us
+        </div>
+
+    </div>
+
+</body>
+
+</html>
